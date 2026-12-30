@@ -26,11 +26,11 @@ flowchart LR
 ```
 ## Servicios incluidos / Included Services
 
-| Servicio | Puerto Interno | Descripción | Archivo de respaldo |
+| Services/Servicio | Internal Port/Puerto Interno | Description/Descripción | File backup/Archivo de respaldo |
 | :--- | :--- | :--- | :--- |
-| **Nginx** | `80` | Proxy inverso y punto de entrada HTTP | `nginx/nginx.conf` |
-| **Grafana** | `3000` | Visualización de métricas y tableros | `docker-compose.yml` |
-| **Prometheus** | `9090` | Recolección de métricas y reglas de alerta | `prometheus/prometheus.yml`, `alerts/alert_rules.yml` |
-| **Node Exporter** | `9100` | Métricas de CPU, RAM, disco y red del host | `docker-compose.yml` |
-| **cAdvisor** | `8080` | Consumo en tiempo real por contenedor | `docker-compose.yml` |
-| **PostgreSQL 16** | `5432` | Base de datos relacional persistente | `docker-compose.yml`, `.env.example` |
+| **Nginx** | `80` | Reverse proxy and HTTP entry point/Proxy inverso y punto de entrada HTTP | `nginx/nginx.conf` |
+| **Grafana** | `3000` | Display metrics and dashboards/Visualización de métricas y tableros | `docker-compose.yml` |
+| **Prometheus** | `9090` | Collect metrics and alert rules/Recolección de métricas y reglas de alerta | `prometheus/prometheus.yml`, `alerts/alert_rules.yml` |
+| **Node Exporter** | `9100` | CPU, RAM, disk, and host network metrics/Métricas de CPU, RAM, disco y red del host | `docker-compose.yml` |
+| **cAdvisor** | `8080` | Real-time consumption per container/Consumo en tiempo real por contenedor | `docker-compose.yml` |
+| **PostgreSQL 16** | `5432` | Persistent relational database/Base de datos relacional persistente | `docker-compose.yml`, `.env.example` |

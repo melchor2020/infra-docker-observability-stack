@@ -23,7 +23,8 @@ Guarantee operational availability **> 99.9%** for mission-critical services (fi
 - **Recovery:** Replica promotion or reintegration after clean validation.
 - **Closure:** Root Cause Analysis (RCA) and threshold or automation tuning.
 
-#Español:
+
+# Español:
 # Diseño de un Clúster de Alta Disponibilidad (HA) sin Punto Único de Falla
 
 **Autor:** Melchor Armando Morales García  

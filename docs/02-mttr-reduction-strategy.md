@@ -1,3 +1,28 @@
+# English:
+# Strategy to Reduce MTTR by 45% Through Observability and Runbooks
+
+**Author:** Melchor Armando Morales García  
+**Context:** SRE operations, incident response, and service continuity  
+**Focus:** Actionable signals, telemetry correlation, and standardized execution
+
+## Problem
+
+Noisy alerts (*alert fatigue*) and missing operational context inflate Mean Time to Detect and Resolve incidents (MTTR), increasing the risk of delayed escalations.
+
+## Framework
+
+1. **Symptom-based alerts:** Trigger pages on user-facing degradation (latency, 5xx errors, sustained saturation > 85–90%) rather than isolated spikes.
+2. **Centralized correlation:** Cross-reference metrics (Prometheus/Grafana), container usage (cAdvisor), and host state (Node Exporter) within a single triage flow.
+3. **Actionable runbooks:** Link every critical alert to a concise 3-step guide (verify → mitigate → escalate) with clear commands and thresholds.
+4. **Post-Incident Reviews (RCA):** Document root causes without blame and turn recurring incidents into preventive rules, tests, or automation scripts.
+
+## Tracking Metrics
+
+- **MTTD (Detection):** Time from fault onset until the alert fires.
+- **MTTR (Resolution):** Time from notification to verified service restoration.
+- **False-positive rate:** Share of alerts closed with no corrective action.
+
+# Español:
 # Estrategia para Reducir el MTTR en un 45% mediante Observabilidad y Runbooks
 
 **Autor:** Melchor Armando Morales García  

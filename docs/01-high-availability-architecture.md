@@ -1,3 +1,27 @@
+# High-Availability (HA) Cluster Architecture Without a Single Point of Failure
+
+**Author:** Melchor Armando Morales García  
+**Context:** Mission-critical infrastructure, DevOps / SRE, and 24/7 operations  
+**Focus:** N+1 redundancy, network segmentation, and verified recovery
+
+## Objective
+
+Guarantee operational availability **> 99.9%** for mission-critical services (financial systems, telecommunications, and 24/7 operations), minimizing the blast radius of hardware, network, or software failures.
+
+## Core Principles
+
+1. **N+1 redundancy at every layer:** Load balancers (Nginx/HAProxy + Keepalived), application nodes, and database replicas with no dependency on a single host.
+2. **Plane separation:** Management, data/replication, and public/DMZ traffic isolated via VLANs and perimeter firewalls.
+3. **Automated health checks:** Sub-minute detection of degraded nodes and automatic failover to healthy replicas.
+4. **Defined RTO / RPO:** Verified incremental backups with periodic restore drills and clear recovery objectives.
+
+## Contingency Flow Summary
+
+- **Detection:** Health probes and latency/error metrics identify degradation.
+- **Isolation:** The load balancer removes the affected node from the active pool.
+- **Recovery:** Replica promotion or reintegration after clean validation.
+- **Closure:** Root Cause Analysis (RCA) and threshold or automation tuning.
+
 # Diseño de un Clúster de Alta Disponibilidad (HA) sin Punto Único de Falla
 
 **Autor:** Melchor Armando Morales García  

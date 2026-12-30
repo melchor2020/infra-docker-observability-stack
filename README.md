@@ -6,8 +6,9 @@
 [![Nginx](https://img.shields.io/badge/Nginx-Reverse%20Proxy-009639?style=for-the-badge&logo=nginx&logoColor=white)](https://nginx.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
-**ES:** Stack de observabilidad, proxy inverso y base de datos listo para producción con **Docker Compose**, acompañado de *papers* técnicos sobre Alta Disponibilidad (HA), reducción de MTTR en un 45% y hardening de servidores Linux.  
 **EN:** Production-ready observability, reverse proxy, and database stack built with **Docker Compose**, paired with technical papers on High Availability (HA), 45% MTTR reduction, and Linux server hardening.
+
+**ES:** Stack de observabilidad, proxy inverso y base de datos listo para producción con **Docker Compose**, acompañado de *papers* técnicos sobre Alta Disponibilidad (HA), reducción de MTTR en un 45% y hardening de servidores Linux.  
 
 ---
 

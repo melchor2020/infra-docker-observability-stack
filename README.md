@@ -22,3 +22,16 @@ flowchart LR
     P -->|Scrape Metrics| CA[cAdvisor :8080]
     G -->|Data Source| P
     G -->|Data Source| PG[(PostgreSQL 16)]
+
+
+## Servicios incluidos / Included Services
+
+| Servicio | Puerto Interno | Descripción | Archivo de respaldo |
+| :--- | :--- | :--- | :--- |
+| **Nginx** | `80` | Proxy inverso y punto de entrada HTTP | `nginx/nginx.conf` |
+| **Grafana** | `3000` | Visualización de métricas y tableros | `docker-compose.yml` |
+| **Prometheus** | `9090` | Recolección de métricas y reglas de alerta | `prometheus/prometheus.yml`, `alerts/alert_rules.yml` |
+| **Node Exporter** | `9100` | Métricas de CPU, RAM, disco y red del host | `docker-compose.yml` |
+| **cAdvisor** | `8080` | Consumo en tiempo real por contenedor | `docker-compose.yml` |
+| **PostgreSQL 16** | `5432` | Base de datos relacional persistente | `docker-compose.yml`, `.env.example` |
+
